@@ -1,2 +1,2 @@
 From the homepage, you can navigate to the 'Add Recipes' page with just one click.
-![image](https://github.com/JakubSzkup1/RecipeAppProject/assets/91326317/1b0c4ea6-ddca-4c90-98fe-18070e7f3c9f)
+![image](https://github.com/JakubSzkup1/RecipeAppProject/assets/91326317/cafb8016-0143-453e-a67c-8e2b49be56e9)
