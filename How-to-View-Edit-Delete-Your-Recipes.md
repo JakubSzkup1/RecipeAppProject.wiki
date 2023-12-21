@@ -1,4 +1,4 @@
-To view your recipes you click 'My Recipes' on the navigation bar at the top of the page.
+# To view your recipes you click 'My Recipes' on the navigation bar at the top of the page.
 From here You can either view your recipes or even edit or delete them!
 ![image](https://github.com/JakubSzkup1/RecipeAppProject/assets/91326317/6a708a87-01ba-4582-8b20-1f931b87009d)
 To edit your recipe hit the blue 'Edit Recipe' button which then prompts you to the edit page which looks like this:
