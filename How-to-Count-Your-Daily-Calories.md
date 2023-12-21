@@ -3,4 +3,4 @@ To access the calorie counter just hit 'Calorie Counter' in the top right of the
 Simply enter your calories and hit 'Add'. The calories will add up every time you add a new amount.
 To clear your calories just hit the 'Clear' button.
 
-![image](https://github.com/JakubSzkup1/RecipeAppProject/assets/91326317/c7ebc263-6d0d-45bf-84c5-d5aa098a04d3)
+![image](https://github.com/JakubSzkup1/RecipeAppProject/assets/91326317/5df664ab-dc66-4c12-b989-c0359c485ea8))
